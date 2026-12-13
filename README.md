@@ -38,27 +38,7 @@ Hey! I'm **PSKINGxd**, a developer exploring low-level programming, graphics and
 
 *Technologies listed here reflect my interests and learning journey, not necessarily professional-level proficiency in every tool.*
 
-## 🚀 Featured Projects
-
-<div align="center">
-
-<img src="gif.gif" width="25%" alt="PSKINGxd Animated GIF">
-
-</div>
-
-- **[PS IMAGE & VIDEO LOADER](https://github.com/PSKINGxd/PS-Image-Video-Loader)** — An Vibe Coded Image & Video Loader for C++ GLFW, GLEW, OpenGL with easy controls.
-- **[C/C++ OpenGL BG Changer Project](https://github.com/PSKINGxd/OpenGL-Background-Changer-Program)** — My first OpenGL program, which changes the background color based on the key you press. Source code is also available.
-
 ## 🎯 Currently Exploring
 
 - C/C++ development
 - Graphics programming and rendering (sometimes)
-- Writing cleaner, more maintainable code
-
----
-
-<div align="center">
-
-**Thanks for visiting my profile! -PSKINGxd** ⭐
-
-</div>
