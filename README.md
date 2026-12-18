@@ -22,7 +22,7 @@
 Hey! I'm **PSKINGxd**, a developer exploring low-level programming, graphics and game development.
 
 - 🔧 Interested in **C/C++ Projects**
-- 🖥️ Exploring **OpenGL and Vulkan**
+- 🖥️ Exploring **SDL2, SDL_Image, SDL_TTF**
 - 🌌 Interested in graphics programming, shaders and rendering
 - 🧪 I enjoy experimenting with software, understanding systems and building projects
 
@@ -33,7 +33,7 @@ Hey! I'm **PSKINGxd**, a developer exploring low-level programming, graphics and
 | Area | Technologies |
 |---|---|
 | Programming | C++ |
-| Graphics | OpenGL |
+| Graphics | SDL2 Software & Accelerated Rendering |
 | Development Tools | VS Code · Git · GitHub |
 
 *Technologies listed here reflect my interests and learning journey, not necessarily professional-level proficiency in every tool.*
