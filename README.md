@@ -2,7 +2,7 @@
 
 # ⚡ PSKINGxd
 
-<img src="gif.gif" width="25%" alt="PSKINGxd Animated Banner">
+<img src="nice.gif" width="25%" alt="PSKINGxd Animated Banner">
 
 ### `C` · `C++` · `Graphics Programming` ·
 
